@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const api = axios.create({ baseURL: "/api" });
+const api = axios.create({ baseURL: "https://lecture-notes-backend-phhy.onrender.com/api" });
 
 // Attach the JWT to every request automatically, if we have one.
 api.interceptors.request.use((config) => {
